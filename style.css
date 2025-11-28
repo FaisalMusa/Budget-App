@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f8f8f8;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+.balance-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+#transaction-form input,
+#transaction-form select,
+#transaction-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 0 5px rgba(0,0,0,0.08);
+}
+
+#transaction-list {
+  list-style: none;
+  padding: 0;
+}
+
+#transaction-list li {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 0 5px rgba(0,0,0,0.08);
+}
